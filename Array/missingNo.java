@@ -1,8 +1,8 @@
 //Missing Number(optimized)
 import java.util.*;
 class missing{
-    int missing2(int[] arr,int n){
-        int sum=arr.length*(arr.length+1)/2;
+    int missing2(int[] arr,int n){              //1,2,4,5,6
+        int sum=arr.length*(arr.length+1)/2; //5*(5+1)/2 =15
         int s=0;
         for(int i=0;i<n;i++){
             
