@@ -2,15 +2,13 @@ import java.util.Scanner;
 class check{
     boolean checksort(int[] arr,int n){
         int start=arr[0];
-        for(int i=1;i<arr.length-1;i++){
+        for(int i=1;i<arr.length;i++){
             
-                if (arr[i]>=arr[i-1]){
+                if (arr[i]<=arr[i-1]){
+                    start=i-1;
 
-
-
-                }
-                else{
                     return false;
+
                 }
 
             }
@@ -25,7 +23,7 @@ class check{
 
 
 
-public class Check_sort {
+public class check_sort {
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         System.out.print("Enter the number of term in arrays:");
@@ -37,8 +35,8 @@ public class Check_sort {
 
         }
         check obj=new check();
-        boolean result=obj.checksort(arr,n);
-        System.out.print(result);
+        System.out.println(obj.checksort(arr,n));
+
         
         
 

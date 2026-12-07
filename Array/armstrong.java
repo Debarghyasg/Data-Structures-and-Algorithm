@@ -1,11 +1,10 @@
 import java.util.*;
 class armstrong1{
     int armstrong2(int n){
-        int original=n; //123
-        int temp1=original; //123
+         //123
+        int temp1=n; //123
         int z=temp1;
         int sum=0;
-        int temp=0;
         int digit=0;
         while(temp1>0){
             digit++;
